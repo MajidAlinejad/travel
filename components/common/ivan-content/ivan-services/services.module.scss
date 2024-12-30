@@ -1,0 +1,10 @@
+.layout {
+  @apply grid grid-cols-1 justify-evenly gap-4 px-2 sm:grid-cols-2 lg:grid-cols-4;
+
+  section {
+    @apply flex items-center justify-start gap-2;
+  }
+  h6 {
+    @apply text-h6 font-h6;
+  }
+}

@@ -1,0 +1,50 @@
+.layout {
+  @apply flex w-full flex-col items-stretch justify-start gap-5;
+
+  .header {
+    @apply text-h3 font-h3 md:text-h2 md:font-h2;
+    b {
+      @apply text-base-primary-5;
+    }
+  }
+
+  .caption {
+    @apply whitespace-pre text-link text-base-natural-5;
+  }
+
+  .garyText {
+    @apply text-base-natural-5;
+  }
+
+  .flexBeetween {
+    @apply flex items-center justify-between;
+  }
+
+  .flexCenter {
+    @apply flex items-center justify-center;
+  }
+
+  .passwordValidator {
+    @apply grid grid-cols-1 items-start gap-2 gap-x-4 md:grid-cols-2;
+
+    .validatorItem {
+      @apply flex items-center justify-start gap-2;
+
+      .success {
+        @apply h-[24px] w-[24px] text-base-success;
+        circle {
+          @apply fill-[#71ffa3];
+        }
+      }
+      .error {
+        @apply h-[24px] w-[24px] text-base-error;
+        circle {
+          @apply fill-base-error;
+        }
+      }
+      small {
+        @apply font-normal;
+      }
+    }
+  }
+}

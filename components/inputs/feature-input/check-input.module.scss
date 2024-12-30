@@ -1,0 +1,22 @@
+.class {
+  @apply grid grid-cols-2 gap-2;
+  .item {
+    @apply relative flex  h-[40px] flex-row-reverse items-center justify-between overflow-hidden rounded-xl border  shadow-sm transition-all duration-300 ease-in-out;
+
+    .image {
+      @apply z-[0] object-cover;
+    }
+
+    .label {
+      @apply z-10 flex h-full w-full items-center justify-between gap-2  bg-transparent px-2 hover:cursor-pointer;
+
+      .title {
+        @apply text-small font-small;
+      }
+
+      .rate {
+        @apply ms-auto flex items-center gap-1 text-pr font-btn;
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+.mega {
+  @apply border-t bg-base-wall pt-14;
+  .first {
+    @apply flex flex-col gap-8 lg:px-8;
+    .banners {
+      @apply flex items-center justify-between gap-2 px-4 lg:px-8;
+    }
+    .links {
+      @apply flex items-center justify-between gap-16 px-4 pb-16 lg:px-8;
+      section:first-of-type {
+        @apply basis-1/2 lg:basis-3/5;
+      }
+
+      section:last-of-type {
+        @apply basis-1/2 gap-4 lg:basis-2/5;
+      }
+    }
+  }
+  .last {
+    @apply flex h-[77px] items-center justify-between bg-base-natural px-16 text-link font-link text-base-natural-4;
+  }
+}
+
+.micro {
+  .first {
+    @apply flex flex-col gap-8 bg-base-wall px-4;
+
+    .links {
+      @apply flex w-full items-center justify-between gap-16 px-4 pb-16;
+      section {
+        @apply w-full gap-4;
+      }
+    }
+  }
+  .last {
+    @apply flex flex-col-reverse items-center justify-between gap-4  bg-base-natural px-6 py-4 text-link font-link text-base-natural-4;
+  }
+}

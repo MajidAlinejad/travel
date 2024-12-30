@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="27" failures="0" errors="0" time="2.551">
+  <testsuite name="useKeyboardCommands" errors="0" failures="0" skipped="0" timestamp="2024-10-29T10:58:01" time="1.296" tests="2">
+    <testcase classname="useKeyboardCommands should call the callback function with the correct command" name="useKeyboardCommands should call the callback function with the correct command" time="0.051">
+    </testcase>
+    <testcase classname="useKeyboardCommands should not call the callback function for unsupported keys" name="useKeyboardCommands should not call the callback function for unsupported keys" time="0.012">
+    </testcase>
+  </testsuite>
+  <testsuite name="useClickOutside" errors="0" failures="0" skipped="0" timestamp="2024-10-29T10:58:01" time="1.268" tests="2">
+    <testcase classname="useClickOutside should call the callback function when clicked outside the element" name="useClickOutside should call the callback function when clicked outside the element" time="0.039">
+    </testcase>
+    <testcase classname="useClickOutside should not call the callback function when clicked inside the element" name="useClickOutside should not call the callback function when clicked inside the element" time="0.009">
+    </testcase>
+  </testsuite>
+  <testsuite name="useBottomScrollListener" errors="0" failures="0" skipped="0" timestamp="2024-10-29T10:58:01" time="1.26" tests="2">
+    <testcase classname="useBottomScrollListener should call the callback when the scroll reaches the bottom" name="useBottomScrollListener should call the callback when the scroll reaches the bottom" time="0.031">
+    </testcase>
+    <testcase classname="useBottomScrollListener should not call the callback when the scroll does not reach the bottom" name="useBottomScrollListener should not call the callback when the scroll does not reach the bottom" time="0.007">
+    </testcase>
+  </testsuite>
+  <testsuite name="useDetectOS" errors="0" failures="0" skipped="0" timestamp="2024-10-29T10:58:01" time="1.423" tests="3">
+    <testcase classname="useDetectOS should detect WIN OS and 64 bitness" name="useDetectOS should detect WIN OS and 64 bitness" time="0.088">
+    </testcase>
+    <testcase classname="useDetectOS should detect WIN OS and 64 bitness from user agent" name="useDetectOS should detect WIN OS and 64 bitness from user agent" time="0.062">
+    </testcase>
+    <testcase classname="useDetectOS should detect MAC OS and default bitness" name="useDetectOS should detect MAC OS and default bitness" time="0.057">
+    </testcase>
+  </testsuite>
+  <testsuite name="useMediaQuery" errors="0" failures="0" skipped="0" timestamp="2024-10-29T10:58:01" time="1.282" tests="5">
+    <testcase classname="useMediaQuery should check for matchMedia support" name="useMediaQuery should check for matchMedia support" time="0.027">
+    </testcase>
+    <testcase classname="useMediaQuery should return true for matched query" name="useMediaQuery should return true for matched query" time="0.01">
+    </testcase>
+    <testcase classname="useMediaQuery should return false for not-matched query" name="useMediaQuery should return false for not-matched query" time="0.006">
+    </testcase>
+    <testcase classname="useMediaQuery should subscribe for media changes" name="useMediaQuery should subscribe for media changes" time="0.007">
+    </testcase>
+    <testcase classname="useMediaQuery should support MediaQueryList&apos;s old event listeners" name="useMediaQuery should support MediaQueryList&apos;s old event listeners" time="0.005">
+    </testcase>
+  </testsuite>
+  <testsuite name="useCopyToClipboard" errors="0" failures="0" skipped="0" timestamp="2024-10-29T10:58:01" time="1.386" tests="1">
+    <testcase classname="useCopyToClipboard should call clipboard API with `test` once" name="useCopyToClipboard should call clipboard API with `test` once" time="0.145">
+    </testcase>
+  </testsuite>
+  <testsuite name="detectOsInUserAgent" errors="0" failures="0" skipped="0" timestamp="2024-10-29T10:58:02" time="0.2" tests="8">
+    <testcase classname="detectOsInUserAgent detectOsInUserAgent(Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.135 Safari/537.36 Edge/12.246) returns WIN" name="detectOsInUserAgent detectOsInUserAgent(Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.135 Safari/537.36 Edge/12.246) returns WIN" time="0.001">
+    </testcase>
+    <testcase classname="detectOsInUserAgent detectOsInUserAgent(Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/87.0.4280.88 Safari/537.36) returns MAC" name="detectOsInUserAgent detectOsInUserAgent(Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/87.0.4280.88 Safari/537.36) returns MAC" time="0.002">
+    </testcase>
+    <testcase classname="detectOsInUserAgent detectOsInUserAgent(Mozilla/5.0 (X11; CrOS x86_64 8172.45.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.64 Safari/537.36) returns OTHER" name="detectOsInUserAgent detectOsInUserAgent(Mozilla/5.0 (X11; CrOS x86_64 8172.45.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.64 Safari/537.36) returns OTHER" time="0.002">
+    </testcase>
+    <testcase classname="detectOsInUserAgent detectOsInUserAgent(Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:15.0) Gecko/20100101 Firefox/15.0.1) returns LINUX" name="detectOsInUserAgent detectOsInUserAgent(Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:15.0) Gecko/20100101 Firefox/15.0.1) returns LINUX" time="0.001">
+    </testcase>
+    <testcase classname="detectOsInUserAgent detectOsInUserAgent(Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.3 Mobile/15E148 Safari/604.1) returns MAC" name="detectOsInUserAgent detectOsInUserAgent(Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.3 Mobile/15E148 Safari/604.1) returns MAC" time="0.001">
+    </testcase>
+    <testcase classname="detectOsInUserAgent detectOsInUserAgent() returns OTHER" name="detectOsInUserAgent detectOsInUserAgent() returns OTHER" time="0.001">
+    </testcase>
+    <testcase classname="detectOsInUserAgent detectOsInUserAgent(OTHERAgent/1.0) returns OTHER" name="detectOsInUserAgent detectOsInUserAgent(OTHERAgent/1.0) returns OTHER" time="0.001">
+    </testcase>
+    <testcase classname="detectOsInUserAgent detectOsInUserAgent(undefined) returns OTHER" name="detectOsInUserAgent detectOsInUserAgent(undefined) returns OTHER" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="debounce" errors="0" failures="0" skipped="0" timestamp="2024-10-29T10:58:02" time="0.147" tests="2">
+    <testcase classname="debounce should call the function only once" name="debounce should call the function only once" time="0.008">
+    </testcase>
+    <testcase classname="debounce should call the function with the last arguments" name="debounce should call the function with the last arguments" time="0.002">
+    </testcase>
+  </testsuite>
+  <testsuite name="hexToRGBA" errors="0" failures="0" skipped="0" timestamp="2024-10-29T10:58:02" time="0.157" tests="2">
+    <testcase classname="hexToRGBA should convert a hex color to an rgba color" name="hexToRGBA should convert a hex color to an rgba color" time="0.002">
+    </testcase>
+    <testcase classname="hexToRGBA should convert a hex color to an rgba color" name="hexToRGBA should convert a hex color to an rgba color" time="0.002">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,10 @@
+.root {
+  @apply flex flex-col items-center justify-center;
+  .container {
+    @apply w-full max-w-[1000px]  rounded-2xl py-10 lg:bg-base-wall lg:shadow-md;
+  }
+}
+
+.base {
+  @apply mx-auto flex w-full max-w-[500px] flex-col items-center justify-stretch gap-4;
+}

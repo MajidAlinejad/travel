@@ -1,0 +1,21 @@
+.baseLayout {
+  @apply grid size-full min-h-screen overflow-y-auto bg-[#F9F9F9] grid-areas-slim  [scrollbar-gutter:auto] motion-safe:scroll-smooth;
+
+  /* direction: ltr; */
+  grid-template-rows: auto 1fr auto;
+
+  > section {
+    @apply mx-auto;
+  }
+}
+
+.containers {
+  @apply container flex w-full flex-col gap-4 p-7 lg:flex-row;
+  .side {
+    @apply h-full max-h-[800px]  w-full rounded-2xl  border bg-base-wall lg:max-w-[316px];
+  }
+
+  .content {
+    @apply grow;
+  }
+}

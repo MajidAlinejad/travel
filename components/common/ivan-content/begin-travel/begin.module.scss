@@ -1,0 +1,17 @@
+.layout {
+  @apply flex gap-8 max-md:flex-col;
+
+  .image {
+    @apply flex basis-1/2 items-center justify-center;
+    img {
+    }
+  }
+
+  .text {
+    @apply flex basis-1/2 flex-col items-start justify-center gap-6;
+  }
+
+  h3 {
+    @apply text-h3 font-h3 max-md:text-h6 max-md:font-h6;
+  }
+}

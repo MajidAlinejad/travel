@@ -1,0 +1,20 @@
+.feed {
+  @apply flex  w-full flex-col items-start justify-center gap-2;
+
+  p {
+    @apply text-base-primary-8;
+  }
+
+  .gray {
+    @apply flex h-[54px] w-full items-center justify-between rounded-2xl bg-base-natural md:h-[75px];
+    small {
+      @apply text-base-primary-8;
+    }
+    div {
+      @apply flex w-full flex-col items-start px-4 py-4;
+    }
+    input {
+      @apply h-full w-full bg-transparent outline-none focus:border-b;
+    }
+  }
+}

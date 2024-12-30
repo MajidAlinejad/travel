@@ -1,0 +1,26 @@
+.class {
+  @apply flex w-full flex-col gap-4;
+  .item {
+    @apply relative flex h-[74px] flex-row-reverse items-center justify-between overflow-hidden rounded-xl transition-all duration-300 ease-in-out hover:h-[140px];
+
+    .image {
+      @apply z-[0] object-cover;
+    }
+
+    .label {
+      @apply z-10 flex h-full w-full items-center justify-between bg-gradient-to-t from-black to-transparent px-3 hover:cursor-pointer;
+
+      div {
+        @apply flex flex-col text-white;
+
+        .title {
+          @apply text-btn font-btn;
+        }
+
+        .desc {
+          @apply text-link font-link;
+        }
+      }
+    }
+  }
+}

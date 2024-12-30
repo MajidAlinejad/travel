@@ -1,0 +1,31 @@
+.baseLayout {
+  @apply grid h-full grid-cols-2 overflow-auto [scrollbar-gutter:auto] motion-safe:scroll-smooth;
+  .content {
+    @apply flex flex-col gap-16 px-14 py-5;
+
+    .contentWapper {
+      @apply mx-auto min-w-[400px] max-w-[500px];
+    }
+  }
+  .graphic {
+    @apply relative bg-slate-100;
+    .top {
+      @apply absolute z-10 w-full;
+      .logo {
+        @apply absolute start-1/2 top-0 z-10 flex translate-x-1/2 flex-col items-center justify-center;
+      }
+
+      .curve {
+        @apply absolute start-1/2 translate-x-1/2;
+      }
+    }
+  }
+}
+
+.mdContent {
+  @apply flex flex-col gap-6  px-4 py-9;
+
+  .mdContentWapper {
+    // @apply py-2;
+  }
+}

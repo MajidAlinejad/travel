@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  nextjs:
+    container_name: nextjs-prod
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - .:/opt/app
+      - /opt/app/node_modules
+      - /opt/app/.next
+    expose:
+      - '8000'
+    networks:
+      - app-network
+    environment:
+      - NODE_ENV=production
+    ports:
+      - "8000:8000"  # Map the exposed port to the host
+
+networks:
+  app-network:
+    driver: bridge

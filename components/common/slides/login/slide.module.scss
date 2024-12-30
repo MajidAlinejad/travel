@@ -1,0 +1,15 @@
+.layout {
+  @apply relative h-full w-full overflow-hidden;
+  .gradient {
+    @apply absolute z-10 h-full w-full bg-gradient-to-b from-base-primary-4 to-base-primary-8 opacity-80;
+  }
+  .card {
+    @apply absolute top-1/2 z-10 w-full -translate-y-1/3;
+  }
+  .text {
+    @apply absolute bottom-12 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center justify-center text-white;
+  }
+  .image {
+    @apply h-full w-full object-cover;
+  }
+}

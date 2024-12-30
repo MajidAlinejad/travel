@@ -1,0 +1,59 @@
+.main {
+  @apply relative bg-transparent transition-all duration-200  lg:left-0 lg:h-[84px] lg:bg-gradient-to-l lg:from-[#134557] lg:to-[#2996BD];
+
+  .banner {
+    @apply z-10 flex h-[66px] w-full items-end justify-center bg-gradient-to-l from-[#134557] to-[#2996BD] lg:hidden;
+  }
+
+  .container {
+    @apply flex h-full w-full items-end justify-center !bg-none max-lg:px-4 max-lg:py-8 max-lg:flex-col;
+  }
+
+  .searchWrapper {
+    @apply flex cursor-pointer items-center justify-between gap-4 bg-base-wall px-0 py-1 font-pr max-lg:grid max-lg:grid-cols-2 max-lg:rounded-2xl max-lg:border max-lg:px-7 max-lg:py-6 max-md:grid-cols-1 lg:bg-base-zinc;
+
+    section {
+      @apply flex  items-baseline gap-1  max-lg:justify-start;
+
+      span {
+        &:first-of-type {
+          @apply me-auto;
+        }
+        @apply block;
+        svg {
+          @apply me-1 inline;
+        }
+      }
+
+      .graySpan {
+        @apply text-base-natural-4;
+        svg {
+          @apply me-1 inline;
+        }
+      }
+    }
+
+    .button {
+      @apply gap-2 !rounded-full bg-base-primary-6 p-0 ps-4;
+
+      svg {
+        @apply ms-auto h-full w-[40px] rounded-full bg-base-primary-7 p-2;
+      }
+    }
+  }
+
+  .curveLeft {
+    @apply absolute left-0 top-0 -translate-x-full max-lg:hidden;
+  }
+  .curveRight {
+    @apply absolute right-0 top-0 translate-x-full -scale-x-100 max-lg:hidden;
+  }
+
+  .div {
+    @apply relative flex w-full cursor-pointer items-center justify-between gap-4 rounded-2xl bg-base-wall px-4 py-4 font-pr shadow-xl max-lg:h-full lg:-bottom-2 lg:h-[142px] lg:w-10/12 lg:min-w-[800px] lg:max-w-[1300px] lg:translate-y-2/4;
+  }
+
+  .caret {
+    @apply absolute -bottom-2 left-1/2 -translate-x-1/2 translate-y-1/2 rounded-full bg-base-zinc p-0.5 text-base-primary-8 shadow-md hover:bg-zinc-300;
+  }
+}

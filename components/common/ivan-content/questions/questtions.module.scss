@@ -1,0 +1,32 @@
+.questions {
+  @apply flex flex-col items-center justify-start gap-8;
+  b {
+    @apply text-base-primary-5;
+  }
+
+  .section {
+    @apply grid grid-cols-2 gap-12 rounded-3xl border border-base-border px-16 py-12 shadow-sm lg:grid-cols-3;
+
+    .span {
+      @apply flex flex-col gap-2;
+    }
+  }
+
+  .accordion {
+    @apply flex flex-col gap-2;
+    .small {
+      @apply rounded-xl border border-base-border shadow data-[state="open"]:border-base-primary-5;
+      button {
+        @apply w-full px-4 text-start text-base-natural-5 no-underline;
+      }
+
+      svg {
+        @apply ms-5 h-[30px] w-[30px] rounded-full bg-base-natural-0.5 p-1.5 text-base-primary-7;
+      }
+
+      div {
+        @apply px-2 text-base-natural-7;
+      }
+    }
+  }
+}

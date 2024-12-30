@@ -1,0 +1,6 @@
+.layout {
+  @apply grid gap-y-4;
+  .control {
+    @apply flex items-center justify-between;
+  }
+}

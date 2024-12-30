@@ -1,0 +1,6 @@
+.layout {
+  @apply flex h-full  w-full flex-col items-center justify-center gap-2 rounded-lg py-2 ring-base-primary-5 disabled:opacity-50 disabled:grayscale data-[select=true]:ring-2;
+  div {
+    @apply flex gap-1;
+  }
+}

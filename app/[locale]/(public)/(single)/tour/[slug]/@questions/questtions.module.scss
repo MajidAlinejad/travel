@@ -1,0 +1,21 @@
+.accordion {
+  @apply flex w-full flex-col gap-2;
+
+  h6 {
+    @apply text-[#475569];
+  }
+  .small {
+    @apply rounded-xl border-2 border-base-border shadow data-[state="open"]:border-base-primary-5;
+    button {
+      @apply w-full px-4 text-start text-base-natural-5 no-underline;
+    }
+
+    svg {
+      @apply ms-5 h-[30px] w-[30px] rounded-full border-2 border-base-primary-2 bg-base-primary-5 p-0.5  text-white;
+    }
+
+    div {
+      @apply px-2 text-link text-base-natural-8;
+    }
+  }
+}

@@ -1,0 +1,24 @@
+.side {
+  @apply relative flex h-full   flex-col gap-4 overflow-hidden rounded-2xl p-4;
+
+  .links {
+    @apply mt-2 flex h-full  w-full grow flex-col gap-1 rounded-2xl bg-slate-100 p-2;
+
+    button {
+      @apply hover:bg-slate-200 data-[selected=true]:bg-white data-[selected=true]:shadow-xl;
+    }
+
+    a:last-child {
+      @apply mt-auto;
+    }
+
+    a:last-child {
+      :last-of-type {
+        @apply text-base-error;
+      }
+    }
+    svg {
+      @apply me-2 h-5 w-5;
+    }
+  }
+}

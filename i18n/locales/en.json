@@ -1,0 +1,430 @@
+{
+  "components": {
+    "containers": {
+      "footer": {
+        "links": {
+          "ourServices": "Our services",
+          "buyingPlaneTickets": "Buying plane tickets",
+          "hotelReservation": "Hotel reservation",
+          "travelTours": "Travel tours",
+          "ecotourismResidences": "Ecotourism residences",
+          "travelPackages": "Travel packages",
+          "supportAndGuidance": "Support and guidance",
+          "contactUs": "Contact us",
+          "termsAndRules": "Terms and rules",
+          "reservationGuide": "Reservation guide",
+          "orderTracking": "Order tracking",
+          "aboutUs": "About us",
+          "ourStory": "Our story",
+          "ourTeam": "Our team",
+          "ourCustomers": "Our customers",
+          "jobOpportunities": "Job opportunities",
+          "newsAndArticles": "News and articles",
+          "socialNetworks": "Social networks",
+          "platformGuide": "Platform guide",
+          "monetizeThePlatform": "Monetize the platform",
+          "frequentlyAskedQuestions": "Frequently asked questions",
+          "digitalCurrencyPrices": "Digital currency prices",
+          "transactionFees": "Transaction fees"
+        },
+        "copyright": "The use of the contents of this website is only for non-commercial purposes and with reference to the source. All rights of this site belong to Evan Pay",
+        "feed": {
+          "register": "Register",
+          "emailAddress": "Email Address",
+          "info": "Be the first to know about special offers and news"
+        }
+      },
+      "navBar": {
+        "links": {
+          "about": "About",
+          "contact": "Contact",
+          "blog": "Blog",
+          "visa": "Visa",
+          "tour": "Tour",
+          "tarry": "Tarry",
+          "hotel": "Hotel",
+          "home": "Home"
+        },
+        "app": "Ivan Application",
+        "login": "login/register",
+        "logged": "welcome {name}"
+      }
+    },
+    "pagination": {
+      "next": "Next",
+      "previous": "Previous"
+    },
+    "common": {
+      "breadcrumbs": {
+        "navigateToHome": "Navigate to Home"
+      },
+      "pagination": {
+        "prev": "Previous",
+        "prevAriaLabel": "Previous page",
+        "next": "Next",
+        "nextAriaLabel": "Next page",
+        "defaultLabel": "Pagination",
+        "pageLabel": "Go to page {pageNumber}"
+      },
+      "sidebar": {
+        "title": "Change page"
+      },
+      "languageDropdown": {
+        "label": "Choose Language"
+      },
+      "themeToggle": {
+        "label": "Toggle Dark Mode"
+      }
+    },
+    "banners": {
+      "smile": {
+        "title": "Smile and travel!",
+        "description": "Ivan Travel is an online system for buying plane tickets, train tickets, bus tickets, charter plane tickets and hotel reservations; A quick and easy way to plan your trips! With just a few clicks, you can buy your ticket to any destination you want, pay your bill online and be ready for your trip without any worries."
+      },
+      "guid": {
+        "title": "Need help?",
+        "description": "You can contact Ivan Travel support at any time of the day or night"
+      },
+      "home": {
+        "title": "See the world better with <important>Ivan Travel</important>!",
+        "sub": "From plane tickets to accommodation and tours, you will have the best travel experience with Ivan Travel."
+      },
+      "app": {
+        "title": "Ivan application",
+        "description": "Unique features, with stunning speed",
+        "download": "Download App"
+      },
+      "phone": {
+        "title": "Phone shopping from Ivan",
+        "description": "Phone shopping from Ivan"
+      },
+      "trade": {
+        "lookingForCashier": "Looking for a reliable <important>cashier</important>?"
+      }
+    }
+  },
+  "layouts": {
+    "base": {
+      "test": "en test"
+    },
+    "error": {
+      "notFound": {
+        "title": "Page could not be found",
+        "description": "Sorry, we couldn't find the page you're after! Try starting again from the homepage."
+      },
+      "internalServerError": {
+        "title": "Internal Server Error",
+        "description": "This page has thrown a non-recoverable error."
+      },
+      "backToHome": "Back to Home"
+    }
+  },
+  "common": {
+    "error": "Oops, there is an error!",
+    "TryAgain": "Try again?",
+    "ContinueReading": "Continue reading",
+    "continue": "continue",
+    "next": "next",
+    "train": "Train",
+    "flight": "Flight",
+    "hotel": "Hotel",
+    "bus": "Bus",
+    "city": "City",
+    "villa": "Residence villa",
+    "tour": "Tour",
+    "flightIn": "Domestic flight",
+    "flightOut": "Foreign flight",
+    "oneWay": "one way",
+    "economy": "economy",
+    "search": "Search",
+    "reset": "Reset",
+    "today": "Today",
+    "toGo": "Go",
+    "return": "Return",
+    "departureDate": "Departure Date",
+    "returnDate": "Return Date",
+    "date": "Date",
+    "till": "to",
+    "to": "to",
+    "pleaseSelect": "Please Select",
+    "passenger": "Passenger(s)",
+    "PassengerNumber": "Number of passenger",
+    "jalali": "Jalali Calendar",
+    "gregorian": "Gregorian Calendar",
+    "adult": "Adult",
+    "child": "Child",
+    "baby": "Baby",
+    "adultHint": "12 years and above",
+    "childHint": "2 to 12 years",
+    "babyHint": "10 days to 2 years",
+    "airport": "Airport",
+    "source": "source",
+    "destination": "Destination",
+    "back": "Back",
+    "currency": "$",
+    "sortBy": "Sort by",
+    "showItem": "Showing <important>{value}</important> out of <important>{total}</important> available items",
+    "ticket": "ticket",
+    "planeTicket": "Plane Ticket",
+    "busTicket": "Bus Ticket",
+    "trainTicket": "Train Ticket",
+    "hotelticket": "Hotel's of",
+    "tours": "Tour's of",
+    "filters": "Filters",
+    "validity": "Validity",
+    "minutes": "minutes",
+    "priceComparison": "Price comparison",
+    "moreInfo": "more info",
+    "close": "close",
+    "male": "Male",
+    "female": "Female",
+    "gender": "gender",
+    "name": "Name",
+    "lastName": "LastName",
+    "passportNo": "Passport Number",
+    "passportCountry": "Passport Issuing Country",
+    "birthDay": "birthday",
+    "birthCountry": "Birth Country",
+    "passportExpiry": "Passport Expiration Date",
+    "nationalCode": "National Code",
+    "reservationInformation": "Reservation information",
+    "temporaryReservationCredit": "Temporary reservation credit",
+    "trackingNumber": "tracking number",
+    "passengerDetails": "Passenger details",
+    "age": "age group",
+    "nameAndSurname": "Name and surname",
+    "email": "Email",
+    "contactInformation": "Contact Information",
+    "contactNumber": "Contact number",
+    "discountCode": "Do you have a discount code?",
+    "confirmPayment": "Confirmation and payment",
+    "confirmflightInformation": "Confirm flight information",
+    "passengerInformationEntry": "Entry of passenger information",
+    "addPassengerList": "Add passenger list",
+    "foreign": "Foreign nationals",
+    "removePassenger": "Remove Passenger",
+    "sendTicket": "Send ticket",
+    "amount": "amount",
+    "yourChoice": "your choice",
+    "selectable": "selectable",
+    "reserved": "reserved",
+    "unselectable": "unselectable",
+    "editPersonalInformation": "Edit personal information",
+    "accountInformation": "Account Information",
+    "withdrawal": "Withdrawal",
+    "deposit": "Deposit",
+    "bankAccountInformation": "Bank Account Information",
+    "editInformation": "Edit Information",
+    "cardNumber": "Card No",
+    "shebaNumber": "Sheba No",
+    "allTrips": "All trips",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "address": "Address",
+    "transaction": {
+      "in": "in",
+      "out": "out",
+      "all": "all"
+    }
+  },
+  "page": {
+    "home": {
+      "ticket": {
+        "title": "Plane Ticket",
+        "description": "Ivan Travel is the largest and most reliable website for online purchase of plane, train and bus tickets in the country. At first, the sale of domestic flight tickets was on the agenda of Ivan Travel; But over time, the possibility of buying other tourism products was added to Ivan Travel.By buying plane tickets from Ivan Travel, you are faced with a reliable and reliable system that meets all your needs. To buy plane tickets online at Ivan Travel, just select your origin, destination and flight date. After clicking on search, the list of air ticket prices to your desired destination will appear. In this list, there are many choices in front of you."
+      },
+      "begin": {
+        "title": "Start your journey with the best prices.",
+        "description": "With Ivan Travel, you have access to a wide selection of domestic and international flights, which allows you to book plane tickets quickly and easily. Using our intelligent automatic booking system, you can compare prices and find the best option. choose for your trip. Our mobile application also allows you to easily purchase your ticket at any time and place. Also, with 24-hour support and the ability to track orders in the user panel, a unique shopping experience We will bring you the plane ticket. Experience a comfortable, fast and economical trip with us."
+      },
+      "perfect": {
+        "title": "Everything for a perfect trip",
+        "description": "With Ivan Travel, your trip will become a unique and worry-free experience. With the wide range of facilities we provide, you can easily and confidently book various tours, various accommodations and luxury hotels. What Whether you want to have a budget trip or looking for a luxury experience, Ivan Travel covers all your needs.",
+        "item1": {
+          "title": "Various tours reservation",
+          "desc": "From nature tours to cultural and historical tours, all the choices are available to you."
+        },
+        "item2": {
+          "title": "Luxury and economical hotels",
+          "desc": "From five-star hotels to budget hotels, the best options for your stay."
+        },
+        "item3": {
+          "title": "Ecotourism and special residences",
+          "desc": "Have a unique and native experience of each region with ecotourism accommodations."
+        }
+      },
+      "questions": {
+        "title": "Your <important>Frequently Asked Questions</important>",
+        "questions": {
+          "item1": {
+            "question": "How can I book a plane ticket through Ivan Travel website?",
+            "answer": "To book a plane ticket, first enter your destination and date of travel and then choose one of the available flights. After choosing the flight, enter the passenger information and make the payment. Your ticket will be It will be issued online."
+          },
+          "item2": {
+            "question": "Can I change or cancel my ticket?",
+            "answer": "Yes, you can change or cancel your ticket. The conditions and fees related to these changes depend on the rules of the airline. For more information, see the change and cancellation rules section of the site."
+          },
+          "item3": {
+            "question": "Is it possible to book tickets for several destinations in one order?",
+            "answer": "Yes, you can book tickets for multiple destinations in one order. For this, use the \"multiple destinations\" option on the flight search page."
+          },
+          "item4": {
+            "question": "How can I download Ivan Travel application?",
+            "answer": "You can download and install the Ivan Travel application through mobile application stores such as Google Play and App Store. The application download link is also available on the site."
+          },
+          "item5": {
+            "question": "How can I view my tickets in the application?",
+            "answer": "After logging in to your account in the application, go to the \"My Orders\" section. All purchased tickets can be seen in this section."
+          },
+          "item6": {
+            "question": "Is my information safe on Ivan Travel site?",
+            "answer": "Yes, all your information is protected using advanced security protocols and your privacy is our priority."
+          },
+          "item7": {
+            "question": "Does Ivan Travel offer discounts or special offers for ticket purchases?",
+            "answer": "Yes, Ivan Travel regularly offers discounts and special offers for ticket purchases. To find out about these offers, you can visit the \"Discounts and Offers\" section on the site or app."
+          },
+          "item8": {
+            "question": "How can I view my tickets in the application?",
+            "answer": "After logging in to your account in the application, go to the \"My Orders\" section. All purchased tickets can be seen in this section."
+          },
+          "item9": {
+            "question": "How can I contact Ivan Travel support?",
+            "answer": "You can contact our 24-hour support by phone number, email or online chat. Contact information is available in the \"Contact Us\" section of the site."
+          }
+        }
+      },
+      "service": {
+        "reservation": {
+          "title": "automatic reservation system",
+          "desc": "Access to all travel services at any time and place with Ivan Travel application."
+        },
+        "TrackOrders": {
+          "title": "Track orders in profile",
+          "desc": "Easily manage and track all reservations and orders in the personal user panel."
+        },
+        "support": {
+          "title": "24 hour support",
+          "desc": "Our support team is ready to answer you around the clock."
+        },
+        "application": {
+          "title": "Mobile Application",
+          "desc": "Fast and easy booking with smart analytics and personalized offers."
+        }
+      },
+      "tours": {
+        "special": "Special tours",
+        "latest": "The latest tours tours",
+        "view": "View all tours"
+      }
+    },
+    "login": {
+      "whyUs": "why us?!",
+      "fastAtTicket": "The fastest plane ticket booking platform",
+      "weSuggesting": "Personalized offers",
+      "bestUX": "Simple and fast user experience",
+      "fastAtSupport": "Speed ​​in service and response",
+      "loginHeader": "<important>login</important> to user account",
+      "loginCaption": "Enter your password to log in to Ivan.",
+      "Phone": "Mobile Number",
+      "PhoneHint": "For example: 091212345678",
+      "password": "password",
+      "PassHint": "Enter your password",
+      "captcha": "Security code",
+      "captchaHint": "Enter captcha code",
+      "forgotPassword": "Forgot your password?",
+      "changePassword": "Review Password",
+      "login": "Login",
+      "dontHaveAccount": "Don't have an account?",
+      "register": "Register",
+      "registerHeader": "<important>Register</important> in Ivan",
+      "registerCaption": "Iran Travel is your travel partner on all routes. With us, traveling becomes an easy and memorable experience.",
+      "name": "Name",
+      "nameHint": "Like: Behrouz",
+      "lastName": "Last name",
+      "lastNameHint": "Like: Ghasemi",
+      "email": "Email",
+      "emailHint": "eg: mail@email.com",
+      "chooseStrongPass": "Choose a strong password",
+      "atLeastDigit": "At least one digit",
+      "atLeast8char": "At least 8 characters",
+      "atLeastLowerChar": "At least one lowercase letter",
+      "atLeastUpperChar": "At least one uppercase letter (A-Z)",
+      "atLeastOneSpecial": "At least one special character (like !@#$%^&*)",
+      "alreadyHaveAccount": "Have an account?",
+      "loginToIvan": "<important>login</important> to Ivan",
+      "loginToIvanCaption": "Enter the code sent to log in to Ivan.",
+      "2FA_Title": "Login with one-time password",
+      "dontGetCode": "Didn't get the code?",
+      "2FA_Submit": "One-time verification code",
+      "2FA_Resend": "Resend code",
+      "second": "second",
+      "loginWithPass": "login with password",
+      "resetPass": "<important>reset</important> password",
+      "resetPassCaption": "Enter your email or mobile number to reset your password.",
+      "resetWithPhone": "Reset with mobile number",
+      "resetWithMail": "Reset with email",
+      "sendOneTimeCode": "Send One Time Code",
+      "enterOneTimeCode": "<important>enter</important> code",
+      "enterOneTimeCodeCaption": "Enter the sent code.",
+      "yourPhone": "Your mobile number:",
+      "phoneWasWrong": "Did you make a mistake?",
+      "edit": "Edit",
+      "sumbitPass": "Confirm Password"
+    },
+    "search": {
+      "updateResult": "Update your search",
+      "updateResultDesc": "Please note that due to price differences and current inventory, be sure to update your search to ensure accurate results."
+    },
+    "flights": {
+      "chooseFlight": "choose flight",
+      "passengerInfo": "passenger details",
+      "confirm": "reservation and confirmation",
+      "pay": "Payment",
+      "issue": "Issue",
+      "seatsMaps": "Map of seats",
+      "travelInformation": "Bus and travel information",
+      "refundRules": "Refund rules"
+    },
+    "pay": {
+      "failed": "Payment failed",
+      "failedMessage": "Payment was not successful",
+      "failDesc": "If the amount is deducted from your bank balance, it will be returned to your account within the next 72 hours.",
+      "details": "Payment details",
+      "success": "Successful payment",
+      "successMessage": "Payment was successful",
+      "printReceipt": "Print receipt"
+    },
+    "dashboard": {
+      "dashboard": "dashboard",
+      "travels": "travels",
+      "passengers": "passengers",
+      "favorites": "favorites",
+      "support": "support",
+      "logout": "logout",
+      "wallet": "wallet"
+    }
+  },
+  "form": {
+    "messages": {
+      "InvalidPhone": "Mobile number must start with 0 or 9 and not exceed 11 digits.",
+      "InvalidEmail": "Email format is wrong.",
+      "InvalidDate": "Date format is wrong.",
+      "InvalidSheba": "Sheba format is wrong.",
+      "min": "Enter at least {value} characters",
+      "isAtleast8Char": "At least 8 characters",
+      "hasLowerChar": "At least one lowercase letter",
+      "hasNumberChar": "At least one number",
+      "hasUpperChar": "At least one uppercase letter (A-Z)",
+      "isIncludeSpecialChar": "At least one special character (like !@#$%^&*)",
+      "unknownError": "An unexpected error has occurred",
+      "passwordsDoNotMatch": "Passwords do not match",
+      "required": "Field is requared",
+      "passengers": {
+        "max": "The maximum number of passengers is 9.",
+        "maxChild": "Per adult, 3 children are allowed, or 2 children and an infant.",
+        "maxBaby": "The number of babies cannot exceed the number of adults."
+      }
+    }
+  }
+}

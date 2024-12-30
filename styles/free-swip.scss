@@ -1,0 +1,8 @@
+.free-swip {
+  .swiper-scrollbar {
+    @apply bg-transparent;
+    .swiper-scrollbar-drag {
+      @apply w-2 rounded-br-none rounded-tr-none bg-base-primary-5 shadow-md;
+    }
+  }
+}

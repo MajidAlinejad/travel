@@ -1,0 +1,64 @@
+.simple {
+  @apply flex flex-col rounded-xl border border-base-border bg-base-wall shadow-sm;
+  .wrapper {
+    @apply flex items-center justify-between gap-2   px-8 pb-2 pt-8;
+
+    .air {
+      @apply flex items-center justify-center gap-2;
+      .icon {
+        @apply relative flex aspect-square h-[47px] w-[47px] items-center justify-center overflow-hidden rounded-full p-2;
+      }
+    }
+  }
+
+  .content {
+    @apply flex h-full grow items-end justify-between  gap-2  px-8 py-4;
+
+    .airplan {
+      @apply relative  h-[15px] grow items-center justify-center after:absolute;
+      &::after {
+        @apply left-1/2 top-0 z-[1] h-0 w-2/3 -translate-x-1/2 translate-y-1/2 border-b border-dashed;
+      }
+      svg {
+        @apply absolute left-1/2 z-10 -translate-x-1/2 -translate-y-1/2;
+      }
+    }
+
+    .location {
+      @apply flex flex-col items-start justify-start gap-1;
+      small {
+        @apply font-medium text-base-natural-5 max-md:font-medium;
+      }
+      h6 {
+        @apply flex items-center gap-2 max-md:text-h6 max-md:font-h6;
+      }
+      p {
+        @apply font-light;
+      }
+    }
+  }
+
+  .price {
+    @apply flex  items-center justify-between  border-t-0 px-8 pb-8;
+
+    div {
+      @apply flex items-center justify-center gap-1;
+    }
+  }
+}
+
+.tags {
+  @apply flex items-center justify-start gap-4 rounded-xl border;
+  div {
+    @apply flex h-[40px] items-center gap-1 rounded-xl px-2 py-0.5 text-base-natural-6;
+    i {
+      @apply h-5 w-5 text-base-primary-5;
+    }
+    small {
+      @apply whitespace-nowrap;
+    }
+    p {
+      @apply font-bold;
+    }
+  }
+}

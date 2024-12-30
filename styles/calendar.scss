@@ -1,0 +1,182 @@
+.ivan-calendar {
+  @apply bg-transparent !shadow-none max-lg:!w-full;
+
+  .rmdp-calendar {
+    @apply bg-base-wall p-2  max-lg:!w-full;
+  }
+
+  .rmdp-header {
+    @apply m-0 py-0 text-base-typography;
+    .rmdp-header-values {
+      @apply text-base-typography;
+    }
+  }
+
+  .rmdp-day-picker {
+    @apply flex items-center justify-evenly gap-4 px-4;
+
+    > div {
+      margin: 0 !important;
+      @apply basis-1/2 border-dashed border-base-border last-of-type:ps-2 lg:last-of-type:border-s;
+    }
+
+    .rmdp-day {
+      @apply flex h-[40px] w-[40px] select-none text-base-typography duration-0;
+      span {
+        @apply inset-0 h-full w-full rounded-lg duration-0;
+      }
+
+      &.rmdp-today span {
+        @apply border border-dashed bg-transparent  text-base-typography;
+      }
+
+      &:not(.rmdp-disabled, .rmdp-day-hidden) span:hover {
+        @apply bg-slate-100 text-base-typography dark:bg-base-natural-8;
+      }
+
+      &.rmdp-selected span:not(.highlight) {
+        @apply border-none bg-base-primary-4 shadow-none;
+      }
+    }
+
+    .rmdp-day.rmdp-disabled {
+      @apply text-base-natural-5  opacity-50 after:absolute;
+      &::after {
+        width: 15px;
+        height: 15px;
+        content: '|';
+        @apply left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rotate-45  font-semibold leading-[15px] text-black opacity-50;
+      }
+    }
+
+    .rmdp-week {
+      @apply py-[1px];
+    }
+
+    .rmdp-week-day {
+      @apply text-base-primary-6;
+    }
+
+    .rmdp-range {
+      @apply bg-base-primary-0.5 shadow-none dark:bg-base-primary-9;
+      span {
+        @apply hover:bg-base-primary-0.5;
+      }
+    }
+
+    .rmdp-range.start:not(.force) {
+      @apply rounded-s-lg bg-base-primary-4;
+      span {
+        @apply hover:rounded-e-none hover:bg-base-primary-0.5;
+      }
+    }
+    .rmdp-range.end:not(.force) {
+      @apply rounded-e-lg bg-base-primary-4;
+      span {
+        @apply hover:rounded-s-none hover:bg-base-primary-0.5;
+      }
+    }
+
+    .rmdp-range.start.end:not(.force) {
+      @apply rounded-lg;
+    }
+  }
+}
+.rmdp-container {
+  @apply w-full;
+}
+.ivan-date-input {
+  @apply h-full min-h-10 w-full rounded-lg border px-2 shadow-sm aria-invalid:ring;
+}
+
+.ivan-calendar-single {
+  border-radius: 1rem !important;
+  @apply bg-transparent max-lg:!w-full;
+
+  &::after {
+  }
+
+  .rmdp-calendar {
+    @apply rounded-2xl bg-base-wall px-2 py-4  max-lg:!w-full;
+  }
+
+  .rmdp-header {
+    @apply m-0 py-2 text-base-typography;
+    .rmdp-arrow-container {
+      @apply h-[30px] w-[30px] rounded-md hover:bg-base-zinc    hover:shadow-none;
+      .rmdp-arrow {
+        @apply mt-[9px] h-[10px] w-[10px] border-base-natural-6;
+      }
+    }
+  }
+
+  .rmdp-day-picker {
+    @apply flex items-center justify-evenly gap-4 px-4;
+
+    > div {
+      margin: 0 !important;
+      @apply basis-1/2 border-dashed border-base-border;
+    }
+
+    .rmdp-day {
+      @apply flex h-[40px] w-[40px] select-none text-base-typography duration-0;
+      span {
+        @apply inset-0 h-full w-full rounded-lg duration-0;
+      }
+
+      &.rmdp-today span {
+        @apply border border-dashed bg-transparent  text-base-typography;
+      }
+
+      &:not(.rmdp-disabled, .rmdp-day-hidden) span:hover {
+        @apply bg-slate-100 text-base-typography dark:bg-base-natural-8;
+      }
+
+      &.rmdp-selected span:not(.highlight) {
+        @apply border-none bg-base-primary-4 shadow-none;
+      }
+    }
+
+    .rmdp-day.rmdp-disabled {
+      @apply text-base-natural-5  opacity-50 after:absolute;
+      &::after {
+        width: 15px;
+        height: 15px;
+        content: '|';
+        @apply left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rotate-45  font-semibold leading-[15px] text-black opacity-50;
+      }
+    }
+
+    .rmdp-week {
+      @apply py-[1px];
+    }
+
+    .rmdp-week-day {
+      @apply text-base-primary-6;
+    }
+
+    .rmdp-range {
+      @apply bg-base-primary-0.5 shadow-none dark:bg-base-primary-9;
+      span {
+        @apply hover:bg-base-primary-0.5;
+      }
+    }
+
+    .rmdp-range.start:not(.force) {
+      @apply rounded-s-lg bg-base-primary-4;
+      span {
+        @apply hover:rounded-e-none hover:bg-base-primary-0.5;
+      }
+    }
+    .rmdp-range.end:not(.force) {
+      @apply rounded-e-lg bg-base-primary-4;
+      span {
+        @apply hover:rounded-s-none hover:bg-base-primary-0.5;
+      }
+    }
+
+    .rmdp-range.start.end:not(.force) {
+      @apply rounded-lg;
+    }
+  }
+}

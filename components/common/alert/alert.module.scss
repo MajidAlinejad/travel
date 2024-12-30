@@ -1,0 +1,12 @@
+.thin {
+  @apply flex w-full items-center gap-3 rounded-lg border bg-opacity-60 px-2 ps-4 max-md:py-2;
+  svg {
+    @apply min-w-[18px];
+  }
+  small {
+    @apply font-normal;
+  }
+  .action {
+    @apply ms-auto text-small;
+  }
+}

@@ -1,0 +1,19 @@
+.trigger {
+  height: 100% !important;
+  @apply flex  w-full flex-col gap-2 bg-base-zinc max-lg:items-start max-lg:px-6;
+
+  p {
+    @apply max-lg:text-h5 max-lg:font-h5;
+  }
+}
+.layout {
+  @apply flex flex-col gap-4;
+
+  .row {
+    @apply flex items-center justify-between gap-2;
+  }
+
+  .item {
+    @apply flex w-full grow items-center gap-2;
+  }
+}

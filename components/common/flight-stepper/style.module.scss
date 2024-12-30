@@ -1,0 +1,10 @@
+.root {
+  @apply flex h-full w-full items-center px-2;
+
+  .span {
+    @apply relative flex basis-1/5 flex-col items-center justify-end gap-2 after:absolute;
+    &:after {
+      @apply left-0 top-1/2 -mt-3 h-2 w-1/2 -translate-x-1/2 -translate-y-1/2 border-t border-dashed last:hidden md:border-t-2;
+    }
+  }
+}

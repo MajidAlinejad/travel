@@ -1,0 +1,41 @@
+.layout {
+  @apply flex flex-row-reverse gap-16 max-md:flex-col;
+
+  div {
+    @apply overflow-y-auto;
+
+    div {
+      @apply grid grid-cols-2 gap-x-4 gap-y-4 max-sm:w-[1140px] max-sm:grid-cols-3;
+    }
+  }
+
+  .image {
+    @apply flex basis-2/5 items-center justify-center;
+    img {
+    }
+  }
+
+  .text {
+    @apply flex basis-3/5 flex-col items-start justify-center gap-6;
+
+    section {
+      @apply relative max-w-[90vw] overflow-y-auto px-2 py-2;
+    }
+  }
+
+  .span {
+    @apply relative flex min-h-max flex-col gap-2 overflow-hidden rounded-2xl  border border-base-border px-7 py-4 shadow-md;
+    &::after {
+      content: ' ';
+      @apply absolute right-[10px] top-1/2 z-10 h-2/3 w-[114px] -translate-y-1/2 translate-x-full  rounded-[8px] bg-base-natural-0.5;
+    }
+
+    &:last-of-type {
+      @apply sm:col-span-2;
+    }
+  }
+
+  h3 {
+    @apply text-h3 font-h3 max-md:text-h6 max-md:font-h6;
+  }
+}

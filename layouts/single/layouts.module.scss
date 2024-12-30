@@ -1,0 +1,10 @@
+.baseLayout {
+  @apply grid size-full min-h-screen overflow-y-auto bg-[#F9F9F9] grid-areas-slim  [scrollbar-gutter:auto] motion-safe:scroll-smooth;
+
+  /* direction: ltr; */
+  grid-template-rows: auto 1fr auto;
+
+  > section {
+    @apply mx-auto;
+  }
+}

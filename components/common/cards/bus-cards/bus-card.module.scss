@@ -1,0 +1,153 @@
+.card {
+  @apply relative flex min-h-[222px]   w-full items-stretch gap-0 overflow-hidden rounded-xl border bg-base-wall;
+
+  .wrapper {
+    @apply flex grow items-center gap-1 rounded-xl rounded-e-none bg-base-wall py-1;
+    .air {
+      @apply flex basis-1/4 flex-col items-center gap-2 px-2;
+      .icon {
+        @apply relative flex aspect-square h-[95px] w-[95px] items-center justify-center overflow-hidden rounded-full  p-2;
+      }
+    }
+    .content {
+      @apply flex h-full grow flex-col items-start justify-between  gap-2 px-2 py-2;
+
+      .row {
+        @apply flex items-end justify-between;
+      }
+
+      .airplan {
+        @apply relative z-0 flex grow items-center justify-center after:absolute;
+        &::after {
+          @apply top-1/2 -z-[1] h-0 w-full -translate-y-1/2 border-b border-dashed;
+        }
+      }
+
+      .location {
+        @apply flex flex-col items-start justify-start gap-1;
+        small {
+          @apply font-medium text-base-natural-5;
+        }
+        h6 {
+          @apply flex items-center gap-2;
+        }
+        p {
+          @apply font-bold;
+        }
+      }
+
+      .tag {
+        @apply relative h-full w-full overflow-x-auto;
+        .tags {
+          @apply absolute flex min-w-max gap-1;
+          div {
+            @apply flex h-[40px] items-center gap-1 rounded-xl  px-2 py-0.5 text-base-natural-6;
+            i {
+              @apply h-5 w-5 text-base-primary-5;
+            }
+            small {
+              @apply whitespace-nowrap;
+            }
+            p {
+              @apply font-bold;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .curve {
+    @apply relative h-auto w-[100px]  bg-base-wall before:absolute after:absolute;
+
+    span {
+      @apply absolute left-1/2 top-1 h-[100px] w-0 -translate-x-1/2 translate-y-1/2 border-l-2 border-dashed;
+    }
+  }
+
+  .price {
+    @apply relative flex basis-1/4 flex-col items-center justify-around rounded-xl rounded-s-none   bg-base-wall px-4 py-6;
+
+    div {
+      @apply flex items-center justify-center gap-1;
+    }
+  }
+}
+
+// mini
+
+.mini {
+  @apply flex flex-col;
+  .wrapper {
+    @apply flex items-center justify-between gap-2 rounded-t-xl  bg-base-wall px-8 pb-2 pt-8;
+
+    .air {
+      @apply flex items-center justify-center gap-2;
+      .icon {
+        @apply relative flex aspect-square h-[47px] w-[47px] items-center justify-center overflow-hidden rounded-full  p-2;
+      }
+    }
+    .tags {
+      @apply flex items-center justify-start gap-4;
+      div {
+        @apply flex h-[40px] items-center gap-1 rounded-xl  px-2 py-0.5 text-base-natural-6;
+        i {
+          @apply h-5 w-5 text-base-primary-5;
+        }
+        small {
+          @apply whitespace-nowrap;
+        }
+        p {
+          @apply font-bold;
+        }
+      }
+    }
+  }
+
+  .content {
+    @apply flex h-full grow items-end justify-between  gap-2  bg-base-wall px-8 py-4;
+
+    .airplan {
+      @apply relative  h-[15px] grow items-center justify-center after:absolute;
+      &::after {
+        @apply left-1/2 top-0 z-[1] h-0 w-2/3 -translate-x-1/2 translate-y-1/2 border-b border-dashed;
+      }
+    }
+
+    .location {
+      @apply flex flex-col items-start justify-start gap-1;
+      small {
+        @apply font-medium text-base-natural-5 max-md:font-medium;
+      }
+      h6 {
+        @apply flex items-center gap-2 max-md:text-h6 max-md:font-h6;
+      }
+      p {
+        @apply font-light;
+      }
+    }
+  }
+
+  .curve {
+    @apply relative h-[100px] overflow-hidden bg-base-wall before:absolute after:absolute;
+    // clip-path: path(
+    //   'm1.8896e-4 0c3.3156 21.142 21.753 37.322 44 37.322 22.247 0 40.684-16.179 44-37.32v300c-4.1638-19.97-22.281-35-44-35s-39.836 15.03-44 35l1.8896e-4 -300z'
+    // );
+
+    span {
+      @apply absolute left-1/2 top-1/2 h-0 w-3/6 -translate-x-1/2 translate-y-1/2 border-b-2 border-dashed;
+    }
+
+    &::after {
+      @apply left-0 top-1/2 h-[100px] w-[100px] -translate-x-1/2 -translate-y-1/2 rounded-full border bg-[#F9F9F9]  shadow-inner shadow-neutral-200;
+    }
+  }
+
+  .price {
+    @apply flex flex-row-reverse items-center justify-between rounded-b-xl  bg-base-wall px-8 pb-8;
+
+    div {
+      @apply flex items-center justify-center gap-1;
+    }
+  }
+}
