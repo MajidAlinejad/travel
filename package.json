@@ -6,7 +6,7 @@
     "name": "NIASA"
   },
   "engines": {
-    "node": "v20"
+    "node": "v26"
   },
   "packageManager": "yarn@1.22.22",
   "scripts": {
